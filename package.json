@@ -85,6 +85,9 @@
     "tsx": "^4.19.2",
     "typescript": "^7.0.2"
   },
+  "overrides": {
+    "minimatch": "^11.0.1"
+  },
   "publishConfig": {
     "access": "public"
   }
